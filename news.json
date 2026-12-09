@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-08T11:46:00.852779+00:00",
+  "updated_at": "2026-12-09T12:31:52.011035+00:00",
   "news": [
+    {
+      "country": "沙特",
+      "category": "中企动态",
+      "title": "Middle East weekly: Dubai courts Chinese tech firms, BYD eyes Qatar hub, Saudi Arabia announces industrial and mining deals, and more - KrASIA",
+      "date": "2026-12-09",
+      "source": "KrASIA",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOR2laWjA2eE1TazdqZFI3RXV6Q1F4U0s4MU1HcGNqQkEyOEhwenFEMGlVNDlXWmN5N3NJc01EMWZ2dHNfcVhUcFpTRVpjdVM5NTlvbGMzbk9TRFBiX1YyR0FnZ1FQTEkyYThNbkFZS19ocG1OOTIwYzJqZkQ2ampVZkg4YkdMN2hGeTBpbDNRb2JGdEl6RFRvejk3ZkpLR2tWd2tsVDdfZi0wVUVpVmZDc3RRNVNOOUtEM2tXMHpsSW5nM0tYY2ZDZXJSQlY3dGxrUGRfNUJyMEVEVnd6Q2ZkS2I0Yw?oc=5",
+      "summary": "Middle East weekly: Dubai courts Chinese tech firms, BYD eyes Qatar hub, Saudi Arabia announces industrial and mining deals, and more KrASIA",
+      "original_title": "Middle East weekly: Dubai courts Chinese tech firms, BYD eyes Qatar hub, Saudi Arabia announces industrial and mining deals, and more - KrASIA",
+      "original_summary": "Middle East weekly: Dubai courts Chinese tech firms, BYD eyes Qatar hub, Saudi Arabia announces industrial and mining deals, and more KrASIA",
+      "translation_status": "翻译失败，保留原文",
+      "value": "待研判",
+      "action": "待核实新闻内容及招商价值"
+    },
     {
       "country": "叙利亚",
       "category": "项目机会",
@@ -128,20 +142,6 @@
       "action": "待核实新闻内容及招商价值"
     },
     {
-      "country": "沙特",
-      "category": "产业动态",
-      "title": "STATS Group steps up Saudi capability with major in-country investment in cutting-edge manufacturing plant - World Pipelines",
-      "date": "2026-12-03",
-      "source": "World Pipelines",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUV9Qay1oQ0RnSTdGRHVKbUc1d1JtNVlXaEhhQ1NJeVc4VU9TNXdoeTY4Z1gyZkkxaXBSSHRlQmVwVFdVWEd3aUNiWDY5VDVaXzFnUV91SVczSlNMcEt4S0MwdXM0eGUxb2pnOGRKVE1CMXYwQ0ZXNzlRdHZTSWk3NG9VclVtTFFUcVhNZjZQM0l5NDE0VExRNEJUSTFaSWlIYkNkVXVRUGIxRWRiYTVqb08yenZlaTZocXY4N0gyNTdiRElEbW5kbjFwdFZocTVFem10MlliSkd5ZUd0azB0WWxkd2FyVGdBdlZZektmR0dxZjA?oc=5",
-      "summary": "STATS Group steps up Saudi capability with major in-country investment in cutting-edge manufacturing plant World Pipelines",
-      "original_title": "STATS Group steps up Saudi capability with major in-country investment in cutting-edge manufacturing plant - World Pipelines",
-      "original_summary": "STATS Group steps up Saudi capability with major in-country investment in cutting-edge manufacturing plant World Pipelines",
-      "translation_status": "翻译失败，保留原文",
-      "value": "待研判",
-      "action": "待核实新闻内容及招商价值"
-    },
-    {
       "country": "叙利亚",
       "category": "产业动态",
       "title": "超越重生：重建叙利亚的经济学 - Al Majalla",
@@ -152,6 +152,20 @@
       "original_title": "Beyond rebirth: the economics of rebuilding Syria - Al Majalla",
       "original_summary": "Beyond rebirth: the economics of rebuilding Syria Al Majalla",
       "translation_status": "已翻译",
+      "value": "待研判",
+      "action": "待核实新闻内容及招商价值"
+    },
+    {
+      "country": "沙特",
+      "category": "产业动态",
+      "title": "STATS Group steps up Saudi capability with major in-country investment in cutting-edge manufacturing plant - World Pipelines",
+      "date": "2026-12-03",
+      "source": "World Pipelines",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUV9Qay1oQ0RnSTdGRHVKbUc1d1JtNVlXaEhhQ1NJeVc4VU9TNXdoeTY4Z1gyZkkxaXBSSHRlQmVwVFdVWEd3aUNiWDY5VDVaXzFnUV91SVczSlNMcEt4S0MwdXM0eGUxb2pnOGRKVE1CMXYwQ0ZXNzlRdHZTSWk3NG9VclVtTFFUcVhNZjZQM0l5NDE0VExRNEJUSTFaSWlIYkNkVXVRUGIxRWRiYTVqb08yenZlaTZocXY4N0gyNTdiRElEbW5kbjFwdFZocTVFem10MlliSkd5ZUd0azB0WWxkd2FyVGdBdlZZektmR0dxZjA?oc=5",
+      "summary": "STATS Group steps up Saudi capability with major in-country investment in cutting-edge manufacturing plant World Pipelines",
+      "original_title": "STATS Group steps up Saudi capability with major in-country investment in cutting-edge manufacturing plant - World Pipelines",
+      "original_summary": "STATS Group steps up Saudi capability with major in-country investment in cutting-edge manufacturing plant World Pipelines",
+      "translation_status": "翻译失败，保留原文",
       "value": "待研判",
       "action": "待核实新闻内容及招商价值"
     },
@@ -213,20 +227,6 @@
     },
     {
       "country": "沙特",
-      "category": "产业动态",
-      "title": "沙特阿拉伯铝业计划临近 - 今日国际铝业",
-      "date": "2026-12-02",
-      "source": "Aluminium International Today",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBVa2ZJX2UzZTRUc0RQSW5Yek5ad0lGZy1NYjZwdEtwSjJhYUdfUzNMbEFUQjNmV1E5RmJSLXNFd3ByUFlrN0Jra3o5ejNSWTM0N1VzTHR3TGMxMWFidDNHaUdTN1VUVTNVMmlwUjFCWFY1OHYzMzhKVkgtRHE?oc=5",
-      "summary": "沙特阿拉伯铝计划日益临近 今日国际铝业",
-      "original_title": "Saudi Arabia aluminium plan moves closer - Aluminium International Today",
-      "original_summary": "Saudi Arabia aluminium plan moves closer Aluminium International Today",
-      "translation_status": "已翻译",
-      "value": "待研判",
-      "action": "待核实新闻内容及招商价值"
-    },
-    {
-      "country": "沙特",
       "category": "中企动态",
       "title": "竞争推动当地投资，中国电动汽车制造商加速海湾扩张 - 财富",
       "date": "2026-12-02",
@@ -235,6 +235,34 @@
       "summary": "竞争推动当地投资，中国电动汽车制造商加速海湾扩张 - 手机财富中文网",
       "original_title": "Chinese EV Makers accelerate Gulf expansion as competition drives local investment - Fortune",
       "original_summary": "Chinese EV Makers accelerate Gulf expansion as competition drives local investment Fortune",
+      "translation_status": "已翻译",
+      "value": "待研判",
+      "action": "待核实新闻内容及招商价值"
+    },
+    {
+      "country": "叙利亚",
+      "category": "项目机会",
+      "title": "From reconstruction to investment: ‘The Report: Syria 2026’ launched in Damascus - EIN Presswire",
+      "date": "2026-12-02",
+      "source": "EIN Presswire",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZGZ6QXUyV3o2TzVqZnBFLXBzbFVCUGFyNFZ2V3pPdGxhcWd6anlwakJhVHJuMFJhNS1WREg3amZFMV8xdzlHR2p2Qmd0MGxpQW53VVN1T01jS3lleURueFdnWm1QVHgwS3M0SEU2VFotaEpvSFl5ZDZBdzRGc0FPZ0llaGtnenl3YVdvNEczcUNBRkZhaW9ESEhfRktLX01yWXBFb1NCUGFRRkdHY2NnT2V6YUE5dGlyOUNnLS03MUk?oc=5",
+      "summary": "From reconstruction to investment: ‘The Report: Syria 2026’ launched in Damascus EIN Presswire",
+      "original_title": "From reconstruction to investment: ‘The Report: Syria 2026’ launched in Damascus - EIN Presswire",
+      "original_summary": "From reconstruction to investment: ‘The Report: Syria 2026’ launched in Damascus EIN Presswire",
+      "translation_status": "翻译失败，保留原文",
+      "value": "待研判",
+      "action": "待核实新闻内容及招商价值"
+    },
+    {
+      "country": "沙特",
+      "category": "产业动态",
+      "title": "沙特阿拉伯铝业计划临近 - 今日国际铝业",
+      "date": "2026-12-02",
+      "source": "Aluminium International Today",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBVa2ZJX2UzZTRUc0RQSW5Yek5ad0lGZy1NYjZwdEtwSjJhYUdfUzNMbEFUQjNmV1E5RmJSLXNFd3ByUFlrN0Jra3o5ejNSWTM0N1VzTHR3TGMxMWFidDNHaUdTN1VUVTNVMmlwUjFCWFY1OHYzMzhKVkgtRHE?oc=5",
+      "summary": "沙特阿拉伯铝计划日益临近 今日国际铝业",
+      "original_title": "Saudi Arabia aluminium plan moves closer - Aluminium International Today",
+      "original_summary": "Saudi Arabia aluminium plan moves closer Aluminium International Today",
       "translation_status": "已翻译",
       "value": "待研判",
       "action": "待核实新闻内容及招商价值"
@@ -264,20 +292,6 @@
       "original_title": "STATS makes further investment in Saudi Arabia - Daily Business",
       "original_summary": "STATS makes further investment in Saudi Arabia Daily Business",
       "translation_status": "已翻译",
-      "value": "待研判",
-      "action": "待核实新闻内容及招商价值"
-    },
-    {
-      "country": "叙利亚",
-      "category": "项目机会",
-      "title": "From reconstruction to investment: ‘The Report: Syria 2026’ launched in Damascus - EIN Presswire",
-      "date": "2026-12-02",
-      "source": "EIN Presswire",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZGZ6QXUyV3o2TzVqZnBFLXBzbFVCUGFyNFZ2V3pPdGxhcWd6anlwakJhVHJuMFJhNS1WREg3amZFMV8xdzlHR2p2Qmd0MGxpQW53VVN1T01jS3lleURueFdnWm1QVHgwS3M0SEU2VFotaEpvSFl5ZDZBdzRGc0FPZ0llaGtnenl3YVdvNEczcUNBRkZhaW9ESEhfRktLX01yWXBFb1NCUGFRRkdHY2NnT2V6YUE5dGlyOUNnLS03MUk?oc=5",
-      "summary": "From reconstruction to investment: ‘The Report: Syria 2026’ launched in Damascus EIN Presswire",
-      "original_title": "From reconstruction to investment: ‘The Report: Syria 2026’ launched in Damascus - EIN Presswire",
-      "original_summary": "From reconstruction to investment: ‘The Report: Syria 2026’ launched in Damascus EIN Presswire",
-      "translation_status": "翻译失败，保留原文",
       "value": "待研判",
       "action": "待核实新闻内容及招商价值"
     },
@@ -1599,6 +1613,20 @@
     },
     {
       "country": "沙特",
+      "category": "中企动态",
+      "title": "美国投资者持有中国、沙特阿拉伯和南非数十亿美元的债务，全球持有量超过4万亿美元 - Business Insider Africa",
+      "date": "2026-11-10",
+      "source": "Business Insider Africa",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNckM1Ry0zWVVYa2xfa3ZZYmVvUmFkaVFCZkRyaGg5V2lKR3VWdTdOSzRtRE9tbkEzNEpXRFJrU012U08tLWRSQjAtWktETjVRM1R0OEJSWkh4aTFiWEd5TGVBOEdlOFl1UkFlRFNKVGdHQk00dm54WlFiUTFsNmZKeTlKd0MxZWtWeTJQb2F3RTVDVndCZzBYWVlZUnhPMDhnQnM0ZUtPZFVwaEJJT0pzRzl6azNjWDR5X256NEJRYUFFSmJ1WUJnZTFqUHFkMWFWeEJhSWFTa3A?oc=5",
+      "summary": "美国投资者持有中国、沙特阿拉伯和南非数十亿美元的债务，全球持有量超过4万亿美元",
+      "original_title": "American investors hold billions in debt from China, Saudi Arabia and South Africa as global holdings surpass $4 trillion - Business Insider Africa",
+      "original_summary": "American investors hold billions in debt from China, Saudi Arabia and South Africa as global holdings surpass $4 trillion Business Insider Africa",
+      "translation_status": "已翻译",
+      "value": "待研判",
+      "action": "待核实新闻内容及招商价值"
+    },
+    {
+      "country": "沙特",
       "category": "产业动态",
       "title": "Lucid says Saudi Arabia plant for Cosmos midsize crossover on track for 2027 despite Gulf conflicts - Automotive News",
       "date": "2026-11-10",
@@ -1621,20 +1649,6 @@
       "summary": "沙特阿拉伯首款电动汽车 雅虎汽车",
       "original_title": "Saudi Arabia's First Electric Vehicles - Yahoo Autos",
       "original_summary": "Saudi Arabia's First Electric Vehicles Yahoo Autos",
-      "translation_status": "已翻译",
-      "value": "待研判",
-      "action": "待核实新闻内容及招商价值"
-    },
-    {
-      "country": "沙特",
-      "category": "中企动态",
-      "title": "美国投资者持有中国、沙特阿拉伯和南非数十亿美元的债务，全球持有量超过4万亿美元 - Business Insider Africa",
-      "date": "2026-11-10",
-      "source": "Business Insider Africa",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNckM1Ry0zWVVYa2xfa3ZZYmVvUmFkaVFCZkRyaGg5V2lKR3VWdTdOSzRtRE9tbkEzNEpXRFJrU012U08tLWRSQjAtWktETjVRM1R0OEJSWkh4aTFiWEd5TGVBOEdlOFl1UkFlRFNKVGdHQk00dm54WlFiUTFsNmZKeTlKd0MxZWtWeTJQb2F3RTVDVndCZzBYWVlZUnhPMDhnQnM0ZUtPZFVwaEJJT0pzRzl6azNjWDR5X256NEJRYUFFSmJ1WUJnZTFqUHFkMWFWeEJhSWFTa3A?oc=5",
-      "summary": "美国投资者持有中国、沙特阿拉伯和南非数十亿美元的债务，全球持有量超过4万亿美元",
-      "original_title": "American investors hold billions in debt from China, Saudi Arabia and South Africa as global holdings surpass $4 trillion - Business Insider Africa",
-      "original_summary": "American investors hold billions in debt from China, Saudi Arabia and South Africa as global holdings surpass $4 trillion Business Insider Africa",
       "translation_status": "已翻译",
       "value": "待研判",
       "action": "待核实新闻内容及招商价值"
@@ -3756,6 +3770,20 @@
     {
       "country": "沙特",
       "category": "产业动态",
+      "title": "沙特阿拉伯计划与特斯拉竞争 - 24/7 Wall St.",
+      "date": "2026-09-22",
+      "source": "24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONGpNV0RuMl8xRTU1WW44OHhOU2FyclAwWElGLWxZanZnWk43b09EYmJCWlpfQkYtb2VnZ05VSTdBQTlrZzRKV2FMZ29EQmNJWWdrUk8tdTdGN1NXamVaMktCM0x3LWtFdEJjaFdkOXE0STZHZ1Bkai1OQ1VBS0JvS09NMkdjRjFBMEdxQg?oc=5",
+      "summary": "沙特阿拉伯计划与特斯拉 24/7 华尔街竞争",
+      "original_title": "Saudi Arabia Plans To Compete With Tesla - 24/7 Wall St.",
+      "original_summary": "Saudi Arabia Plans To Compete With Tesla 24/7 Wall St.",
+      "translation_status": "已翻译",
+      "value": "待研判",
+      "action": "待核实新闻内容及招商价值"
+    },
+    {
+      "country": "沙特",
+      "category": "产业动态",
       "title": "胡塞武装推进后沙特国防基金加大海事投资 - 海洋科技新闻",
       "date": "2026-09-22",
       "source": "Marine Technology News",
@@ -3791,20 +3819,6 @@
       "summary": "海湾地区旨在重振叙利亚至北非的贸易走廊 《环球金融杂志》",
       "original_title": "Gulf Aims to Revive Syrian Trade Corridor to North Africa - Global Finance Magazine",
       "original_summary": "Gulf Aims to Revive Syrian Trade Corridor to North Africa Global Finance Magazine",
-      "translation_status": "已翻译",
-      "value": "待研判",
-      "action": "待核实新闻内容及招商价值"
-    },
-    {
-      "country": "沙特",
-      "category": "产业动态",
-      "title": "沙特阿拉伯计划与特斯拉竞争 - 24/7 Wall St.",
-      "date": "2026-09-22",
-      "source": "24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONGpNV0RuMl8xRTU1WW44OHhOU2FyclAwWElGLWxZanZnWk43b09EYmJCWlpfQkYtb2VnZ05VSTdBQTlrZzRKV2FMZ29EQmNJWWdrUk8tdTdGN1NXamVaMktCM0x3LWtFdEJjaFdkOXE0STZHZ1Bkai1OQ1VBS0JvS09NMkdjRjFBMEdxQg?oc=5",
-      "summary": "沙特阿拉伯计划与特斯拉 24/7 华尔街竞争",
-      "original_title": "Saudi Arabia Plans To Compete With Tesla - 24/7 Wall St.",
-      "original_summary": "Saudi Arabia Plans To Compete With Tesla 24/7 Wall St.",
       "translation_status": "已翻译",
       "value": "待研判",
       "action": "待核实新闻内容及招商价值"
@@ -4188,6 +4202,20 @@
       "action": "待核实新闻内容及招商价值"
     },
     {
+      "country": "叙利亚",
+      "category": "项目机会",
+      "title": "Gulf Capital Bets Big On Syria: Inside The $216B Reconstruction Race - Forbes Middle East",
+      "date": "2026-09-07",
+      "source": "Forbes Middle East",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaVA2elJ6VElJSEZMeGhCLVhyTXp1SHZyUkpfZTJrNHo5UF9GMWU3UV9ZVjk5eHlnQ2ludnBOYlBfNTl6MzB1blloaFB3UzMxcFAzS213bk4zeWtXSjdJRmY0WF85VlhwZXdEVTc3Z1BZWTlDM1JVbUJaMTFXU0tQa1VGWk8yWTNPUkpMX1FESl93UWNBNldTSWpmNUk4NTFuYzQwZjRySmxDdG5vMGdfdVJMMA?oc=5",
+      "summary": "Gulf Capital Bets Big On Syria: Inside The $216B Reconstruction Race Forbes Middle East",
+      "original_title": "Gulf Capital Bets Big On Syria: Inside The $216B Reconstruction Race - Forbes Middle East",
+      "original_summary": "Gulf Capital Bets Big On Syria: Inside The $216B Reconstruction Race Forbes Middle East",
+      "translation_status": "翻译失败，保留原文",
+      "value": "待研判",
+      "action": "待核实新闻内容及招商价值"
+    },
+    {
       "country": "沙特",
       "category": "产业动态",
       "title": "惠普通过人工智能、制造和技能投资扩大沙特业务 - 《计算机周刊》",
@@ -4510,20 +4538,6 @@
       "action": "待核实新闻内容及招商价值"
     },
     {
-      "country": "沙特",
-      "category": "项目机会",
-      "title": "沙特金融科技工业项目贷款上半年猛增 130% - 阿拉伯新闻",
-      "date": "2026-08-27",
-      "source": "Arab News",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdk1YejVIdXVRcnBqNkxMblRjOGYzQUJhR1V3anZHVWljV20yUTBUQjF4VW9WZFlaUE1EcFRMeTRkSWU4ZVl4MGJDb2REUmxWeE1KendqcHo1dGZuMGZmZHdiLTdQR0lwTEcxSmtlOXRXaExPU1d6R2dZMGpsM2RaQW5ZWTVwdjU1VHRLR0lnZC02b24yNUwxc0haQlpxdUh5OVMw?oc=5",
-      "summary": "上半年沙特金融科技对工业项目的贷款猛增 130%",
-      "original_title": "Saudi fintech lending to industrial projects jumps 130% in H1 - Arab News",
-      "original_summary": "Saudi fintech lending to industrial projects jumps 130% in H1 Arab News",
-      "translation_status": "已翻译",
-      "value": "待研判",
-      "action": "待核实新闻内容及招商价值"
-    },
-    {
       "country": "叙利亚",
       "category": "投资政策",
       "title": "谁为叙利亚重建买单？居民抵制大马士革东部投资者主导的项目 - The Tahrir Institute for Middle East Policy -",
@@ -4533,6 +4547,20 @@
       "summary": "谁为叙利亚重建买单？居民抵制大马士革东部投资者主导的项目 The Tahrir Institute for Middle East Policy -",
       "original_title": "Who Pays for Syria’s Reconstruction? Residents Push Back on Investor-Led Projects in Eastern Damascus - The Tahrir Institute for Middle East Policy -",
       "original_summary": "Who Pays for Syria’s Reconstruction? Residents Push Back on Investor-Led Projects in Eastern Damascus The Tahrir Institute for Middle East Policy -",
+      "translation_status": "已翻译",
+      "value": "待研判",
+      "action": "待核实新闻内容及招商价值"
+    },
+    {
+      "country": "沙特",
+      "category": "项目机会",
+      "title": "沙特金融科技工业项目贷款上半年猛增 130% - 阿拉伯新闻",
+      "date": "2026-08-27",
+      "source": "Arab News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdk1YejVIdXVRcnBqNkxMblRjOGYzQUJhR1V3anZHVWljV20yUTBUQjF4VW9WZFlaUE1EcFRMeTRkSWU4ZVl4MGJDb2REUmxWeE1KendqcHo1dGZuMGZmZHdiLTdQR0lwTEcxSmtlOXRXaExPU1d6R2dZMGpsM2RaQW5ZWTVwdjU1VHRLR0lnZC02b24yNUwxc0haQlpxdUh5OVMw?oc=5",
+      "summary": "上半年沙特金融科技对工业项目的贷款猛增 130%",
+      "original_title": "Saudi fintech lending to industrial projects jumps 130% in H1 - Arab News",
+      "original_summary": "Saudi fintech lending to industrial projects jumps 130% in H1 Arab News",
       "translation_status": "已翻译",
       "value": "待研判",
       "action": "待核实新闻内容及招商价值"
